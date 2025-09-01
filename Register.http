@@ -1,0 +1,10 @@
+@host = https://localhost:7157
+
+POST {{host}}/auth/register
+Content-Type: application/json
+{
+  "FirstName": "Hardik",
+  "LastName": "Kumar",
+  "Email": "hardak9@gmail.com",
+  "Password": "123456"
+}
